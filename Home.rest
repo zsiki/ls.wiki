@@ -1,2 +1,3 @@
-Welcome to the ls wiki!
-= Landsurveying Calculation plug in for QGIS =
+Welcome to the ls (Landsurveying Calculation) wiki!
+
+Landsurveying Calculation plug in for QGIS is part of the SMOLE II project.
