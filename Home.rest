@@ -1,3 +1,3 @@
 Welcome to the ls (Landsurveying Calculation aka Surveying Calculation) wiki!
 
-Surveying Calculation plug in for QGIS is part of the SMOLE II project.
+Surveying Calculation plug for QGIS is part of the SMOLE II project.
